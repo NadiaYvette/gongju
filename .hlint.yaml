@@ -22,3 +22,5 @@
 - ignore: {name: "Use camelCase"}
 - ignore: {name: "Reduce duplication"}
 - ignore: {name: "Eta reduce"}
+- ignore: {name: "Use first"}
+- ignore: {name: "Use second"}

@@ -15,7 +15,7 @@ cat << 'EOF' > packages/gongju-dissect/gongju-dissect.cabal
 cabal-version:      3.0
 name:               gongju-dissect
 version:            0.1.0.0
-synopsis:           Zero-dependency McBride Clown/Joker polynomial dissection and constant-stack traversals
+synopsis:           Zero-dependency McBride dissection & constant-stack traversals
 description:
     Implements Conor McBride's 'Clowns to the Left of me, Jokers to the Right'
     (POPL 2008) polynomial dissection over GHC.Generics, paired with an orphan-free
@@ -354,6 +354,8 @@ cat << 'EOF' > packages/gongju-dissect/test/Main.hs
 {-# LANGUAGE DeriveFunctor #-}
 {-# LANGUAGE TypeFamilies #-}
 {-# LANGUAGE UndecidableInstances #-}
+{-# HLINT ignore "Use first" #-}
+{-# HLINT ignore "Use second" #-}
 module Main (main) where
 
 import Control.Monad (when)
