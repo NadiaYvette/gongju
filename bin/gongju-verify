@@ -15,7 +15,7 @@ verify_hlint() {
   fi
 
   if [[ -n "${hlint_cmd}" ]]; then
-    "${hlint_cmd}" "${REPO_ROOT}"/packages/gongju*/src >/dev/null
+    (cd "${REPO_ROOT}" && "${hlint_cmd}" packages/*/src >/dev/null)
     echo "  [+] Clean HLint run: 0 hints."
   else
     echo "  [SKIP] hlint binary not found."
