@@ -27,3 +27,4 @@ TAGS
 
 # Local cabal overrides
 cabal.project.local
+.yamaarashi/
