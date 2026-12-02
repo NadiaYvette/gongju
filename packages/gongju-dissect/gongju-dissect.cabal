@@ -1,6 +1,6 @@
 cabal-version:      3.0
 name:               gongju-dissect
-version:            0.1.0.0
+version:            0.1.2.0
 synopsis:           Zero-dependency McBride dissection & constant-stack traversals
 description:
     Implements Conor McBride's 'Clowns to the Left of me, Jokers to the Right'
